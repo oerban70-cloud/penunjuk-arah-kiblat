@@ -5,7 +5,7 @@ medan magnet bumi, ESP32 menghitung sudutnya terhadap arah kiblat, lalu layar
 OLED menampilkan heading + panah penunjuk dan buzzer berbunyi saat arah sudah
 tepat.
 
-🎬 Video demo: link menyusul setelah upload
+🎬 Video demo: https://www.youtube.com/shorts/VuCYNpJCXDw
 
 ## Kenapa alat ini dibuat
 
