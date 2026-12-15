@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/VuCYNpJCXDw
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // PenunjukArahKiblat.ino — Penunjuk arah kiblat digital
 // ESP32 + kompas HMC5883L + layar OLED SSD1306 + buzzer.
 //
